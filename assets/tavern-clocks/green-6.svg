@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 320" role="img" aria-labelledby="title desc">
+  <title id="title">Herbal Grog Tavern Clock - 6 segments</title>
+  <desc id="desc">A tavern mug clock asset with 6 stacked liquid segments for Herbal Grog.</desc>
+  <defs>
+    <linearGradient id="woodGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8d5a2d"/>
+      <stop offset="50%" stop-color="#5f381d"/>
+      <stop offset="100%" stop-color="#3e2415"/>
+    </linearGradient>
+    <linearGradient id="metalGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f1d08b"/>
+      <stop offset="100%" stop-color="#8f6830"/>
+    </linearGradient>
+    <linearGradient id="liquidGradient-green" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#a6d77a"/>
+      <stop offset="100%" stop-color="#4f8b3a"/>
+    </linearGradient>
+    <radialGradient id="shineGradient-green" cx="30%" cy="20%" r="85%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#110906" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <rect width="256" height="320" rx="24" fill="#000000" opacity="0"/>
+
+  <g filter="url(#shadow)">
+    <path d="M56 56 h116 a16 16 0 0 1 16 16 v176 a16 16 0 0 1 -16 16 h-116 a16 16 0 0 1 -16 -16 v-176 a16 16 0 0 1 16 -16z"
+      fill="url(#woodGradient)" stroke="#e3bf78" stroke-width="4"/>
+    <path d="M184 94 q42 4 42 46 q0 42 -42 46" fill="none" stroke="#d6b06e" stroke-width="16" stroke-linecap="round"/>
+    <path d="M184 94 q42 4 42 46 q0 42 -42 46" fill="none" stroke="#694222" stroke-width="8" stroke-linecap="round"/>
+
+    <rect x="64" y="100" width="100" height="148" rx="18"
+      fill="#ead7ab" fill-opacity="0.34" stroke="#a67c44" stroke-width="2"/>
+
+    <g id="segments" data-segments="6">
+
+    <g id="segment-1" class="segment" data-segment="1">
+      <rect x="64" y="100.00" width="100" height="19.67" rx="3.54"
+        fill="url(#liquidGradient-green)" stroke="rgba(255,244,214,0.18)" stroke-width="1.5"/>
+      <rect x="71" y="104.00" width="82" height="6.69" rx="3.54"
+        fill="url(#shineGradient-green)" opacity="0.34"/>
+    </g>
+    <g id="segment-2" class="segment" data-segment="2">
+      <rect x="64" y="125.67" width="100" height="19.67" rx="3.54"
+        fill="url(#liquidGradient-green)" stroke="rgba(255,244,214,0.18)" stroke-width="1.5"/>
+      <rect x="71" y="129.67" width="82" height="6.69" rx="3.54"
+        fill="url(#shineGradient-green)" opacity="0.34"/>
+    </g>
+    <g id="segment-3" class="segment" data-segment="3">
+      <rect x="64" y="151.33" width="100" height="19.67" rx="3.54"
+        fill="url(#liquidGradient-green)" stroke="rgba(255,244,214,0.18)" stroke-width="1.5"/>
+      <rect x="71" y="155.33" width="82" height="6.69" rx="3.54"
+        fill="url(#shineGradient-green)" opacity="0.34"/>
+    </g>
+    <g id="segment-4" class="segment" data-segment="4">
+      <rect x="64" y="177.00" width="100" height="19.67" rx="3.54"
+        fill="url(#liquidGradient-green)" stroke="rgba(255,244,214,0.18)" stroke-width="1.5"/>
+      <rect x="71" y="181.00" width="82" height="6.69" rx="3.54"
+        fill="url(#shineGradient-green)" opacity="0.34"/>
+    </g>
+    <g id="segment-5" class="segment" data-segment="5">
+      <rect x="64" y="202.67" width="100" height="19.67" rx="3.54"
+        fill="url(#liquidGradient-green)" stroke="rgba(255,244,214,0.18)" stroke-width="1.5"/>
+      <rect x="71" y="206.67" width="82" height="6.69" rx="3.54"
+        fill="url(#shineGradient-green)" opacity="0.34"/>
+    </g>
+    <g id="segment-6" class="segment" data-segment="6">
+      <rect x="64" y="228.33" width="100" height="19.67" rx="3.54"
+        fill="url(#liquidGradient-green)" stroke="rgba(255,244,214,0.18)" stroke-width="1.5"/>
+      <rect x="71" y="232.33" width="82" height="6.69" rx="3.54"
+        fill="url(#shineGradient-green)" opacity="0.34"/>
+    </g>
+    </g>
+
+    <g id="segment-guides">
+      <line x1="70" y1="122.67" x2="158" y2="122.67" stroke="#8f6b3d" stroke-opacity="0.55" stroke-width="2" stroke-linecap="round"/><line x1="70" y1="148.33" x2="158" y2="148.33" stroke="#8f6b3d" stroke-opacity="0.55" stroke-width="2" stroke-linecap="round"/><line x1="70" y1="174.00" x2="158" y2="174.00" stroke="#8f6b3d" stroke-opacity="0.55" stroke-width="2" stroke-linecap="round"/><line x1="70" y1="199.67" x2="158" y2="199.67" stroke="#8f6b3d" stroke-opacity="0.55" stroke-width="2" stroke-linecap="round"/><line x1="70" y1="225.33" x2="158" y2="225.33" stroke="#8f6b3d" stroke-opacity="0.55" stroke-width="2" stroke-linecap="round"/>
+    </g>
+
+    <path d="M62 88 q10 -18 26 0 q8 -16 24 -2 q11 -17 26 0 q8 -14 20 0 q11 -12 22 2 v14 h-118 z"
+      fill="#f6f1df" stroke="#e8e0c4" stroke-width="3"/>
+
+    <path d="M58 64 h112" stroke="url(#metalGradient)" stroke-width="10" stroke-linecap="round"/>
+    <path d="M60 262 h108" stroke="url(#metalGradient)" stroke-width="10" stroke-linecap="round"/>
+  </g>
+</svg>
